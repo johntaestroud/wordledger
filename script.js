@@ -9,7 +9,7 @@ const ARTICLES = [
     excerpt:'"Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur'
   },
   {
-    id:'2', tag:'Faith', date:'2026', ts: Date.parse('2026-05-15'),
+    id:'2', tag:'Commandments', date:'2026', ts: Date.parse('2026-05-15'),
     readTime:'', source:'Bible', author:'',
     title:'Walk By Faith Not By Sight',
     excerpt:'aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia.'
@@ -45,7 +45,7 @@ const ARTICLES = [
     excerpt:'Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.'
   },
   {
-    id:'8', tag:'Faith', date:'2027', ts: Date.parse('2026-04-29'),
+    id:'8', tag:'Commandments', date:'2027', ts: Date.parse('2026-04-29'),
     readTime:'', source:'Bible', author:'',
     title:'Iaculis massa nisl',
     excerpt:'Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.'
@@ -79,7 +79,7 @@ const ARTICLES = [
   /* Map tag → CSS variable slug */
 const TAG_SLUG = {
   'Salvation':      'salvation',
-  'Faith':          'faith',
+  'Commandments':   'commandments',
   'Type':           'type',
   'Sin':            'sin',
   'Disciples':      'disciples',
@@ -145,8 +145,8 @@ window.dismissArticle = function(id) {
   S.dismissedIds.add(id); saveSet('tf_dismissedIds', S.dismissedIds); render();
 };
 window.setTag  = function(t) { S.tag  = t || null; localStorage.setItem('tf_tag', t || ''); render(); };
-window.setView = function(v) { S.view = v;         localStorage.setItem('tf_view', v);       render(); };
-window.setSort = function(s) { S.sort = s;         localStorage.setItem('tf_sort', s);       render(); };
+window.setView = function(v) { S.view = v;         localStorage.setItem('tf_view', v);      render(); };
+window.setSort = function(s) { S.sort = s;         localStorage.setItem('tf_sort', s);      render(); };
 
 /* 
    HTML BUILDERS...
@@ -352,3 +352,60 @@ document.getElementById('js-date').textContent = new Date().toLocaleDateString('
 
 applyTheme();
 render();
+
+/********
+   GLOSSARY...
+    *******/
+document.addEventListener('DOMContentLoaded', () => {
+  const searchInput = document.getElementById('search-input');
+  const sections = document.querySelectorAll('.letter-group');
+  const noResults = document.getElementById('no-results');
+  const nav = document.querySelector('.alphabet-index');
+
+  // 1. Live Search Filter
+  function filterEntries() {
+    const query = searchInput.value.toLowerCase().trim();
+    let anyVisible = false;
+
+    sections.forEach((sec) => {
+      let hasMatch = false;
+      sec.querySelectorAll('.entry-row').forEach((row) => {
+        const match = row.textContent.toLowerCase().includes(query);
+        row.style.display = match ? '' : 'none';
+        if (match) hasMatch = true;
+      });
+      sec.style.display = hasMatch ? '' : 'none';
+      if (hasMatch) anyVisible = true;
+    });
+
+    noResults.hidden = anyVisible;
+  }
+
+  searchInput.addEventListener('input', filterEntries);
+
+  // 2. Smooth Jump & Gentle Warm Highlight
+  nav.addEventListener('click', (e) => {
+    if (e.target.tagName !== 'A') return;
+    e.preventDefault();
+
+    if (searchInput.value) {
+      searchInput.value = '';
+      filterEntries();
+    }
+
+    const target = document.querySelector(e.target.getAttribute('href'));
+    if (!target) return;
+
+    window.scrollTo({ top: target.offsetTop - 32, behavior: 'smooth' });
+
+    target.querySelector('h2').animate(
+      [{ color: '#222621', backgroundColor: '#efece6' }, { color: '#849181', backgroundColor: 'transparent' }],
+      { duration: 800, easing: 'ease-out' }
+    );
+  });
+
+  // 3. Auto-disable unused letters
+  nav.querySelectorAll('a').forEach((link) => {
+    if (!document.querySelector(link.getAttribute('href'))) link.classList.add('disabled');
+  });
+});

@@ -1,88 +1,568 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Word Ledger</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
-        rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Word Ledger</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+<body>
 
-<body translate="no">
- 
-
-    <div id="progress-bar"></div>
-
-    <header>
-        <div class="header-inner">
-            <div class="header-top">
-                <span class="header-date" id="js-date"></span>
-                <div class="header-meta">
-                    <span class="read-count" id="js-read-count"></span>
-                    <button class="saved-pill" id="js-saved-pill">0 saved</button>
-                </div>
-            </div>
-            <div class="header-main">
-                <div>
-                    <div class="masthead-title" id="js-home">
-                        <span class="masthead-the">WORD</span> LEDGER
+  <div class="calm-shell">
+    <!-- Left Sticky Editorial Index -->
+    <aside class="calm-sidebar">
+      <div class="intro">
+        <span class="kicker"><span class="purpose">Purpose</span>, <span class="instruction">Instruction</span> & <span class="commandment">Commandment</span></span>
+          <div class="masthead-title" id="js-home">
+                        <a href="index.html"><span class="masthead-the">WORD</span> LEDGER</a>
                     </div>
-                    <div class="masthead-sub">Thy word is a lamp unto my feet, and a light unto my path</div>
+        <!-- <h1></h1> -->
+        <p></p>
+      </div>
+
+      <div class="search-field">
+        <input type="search" id="search-input" placeholder="Search…">
+      </div>
+
+      <nav class="alphabet-index" aria-label="Alphabetical index">
+        <a href="#letter-a">A</a><a href="#letter-b">B</a><a href="#letter-c">C</a>
+        <a href="#letter-d">D</a><a href="#letter-e">E</a><a href="#letter-f">F</a>
+        <a href="#letter-g">G</a><a href="#letter-h">H</a><a href="#letter-i">I</a>
+        <a href="#letter-j">J</a><a href="#letter-k">K</a><a href="#letter-l">L</a>
+        <a href="#letter-m">M</a><a href="#letter-n">N</a><a href="#letter-o">O</a>
+        <a href="#letter-p">P</a><a href="#letter-q">Q</a><a href="#letter-r">R</a>
+        <a href="#letter-s">S</a><a href="#letter-t">T</a><a href="#letter-u">U</a>
+        <a href="#letter-v">V</a><a href="#letter-w">W</a><a href="#letter-x">X</a>
+        <a href="#letter-y">Y</a><a href="#letter-z">Z</a>
+      </nav>
+    </aside>
+
+    <!-- Right Minimalist Reading Stream -->
+    <main class="calm-stream">
+      <p id="no-results" class="empty-note" hidden>No match is found.</p>
+
+      <section id="letter-a" class="letter-group">
+        <h2>A</h2>
+        <details class="entry-row">
+            <summary>
+                <div class="entry-head">
+                    <h3>Adam</h3>
+                    <span class="meta">Creation From Dust</span>
                 </div>
-                <button class="theme-btn" id="js-theme" aria-label="Toggle theme">
-                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="4" />
-                        <path
-                            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
-                    </svg>
-                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-                    </svg>
-                </button>
+                <p>Creation Era · Garden of Eden → Fallen Era · Outside of Eden</p>
+            </summary>
+            <div class="entry-detail">
+        
+                <div>
+                    <p><strong><span class="purpose">Purpose </span> &middot; Genesis 1:28</strong></p>
+                    <p>And God blessed them, and God said unto them, <strong> <span class="purpose"> Be fruitful, and multiply, and replenish the earth, and subdue it: and have dominion over the fish of the sea, and over the fowl of the air, and over every living thing that moveth upon the earth.</span></strong></p>
+                </div>
+        
+             <br>
+        
+                <div>
+                    <p><strong><span class="instruction">Instruction</span> &middot; Genesis 2:15</strong></p>
+                    <p>And the LORD God took the man, and put him into the garden of Eden <strong><span class="instruction">to dress it and to keep it.</span></strong></p>
+                </div>
+        
+                <br>
+        
+                <div>
+                    <p><strong><span class="commandment">Commandment</span> &middot; Genesis 2:16&ndash;17</strong></p>
+                    <p>And the LORD God commanded the man, saying, Of every tree of the garden thou mayest freely eat: <strong><span class="commandment">But of the tree of the knowledge of good and evil, thou shalt not eat of it</span></strong>: for in the day that thou eatest thereof thou shalt surely die.</p>
+                </div>
+
+                 <br>
+        
+                <div>
+                    <p><strong><span class="instruction">Instruction</span> &middot; Genesis 3:23</strong></p>
+                    <p>Therefore the LORD God sent him forth from the garden of Eden, <strong><span class="instruction">to till the ground from whence he was taken.</span></strong></p>
+                </div>
+        
             </div>
-        </div>
-    </header>
+        </details>
 
-    <main id="js-main"></main>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Abram / Abraham</h3>
+              <span class="meta">Ur of the Chaldees</span>
+            </div>
+            <p>Patriarchal Era · Ur of the Chaldees to Canaan</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
 
-    <footer>
-        <div class="footer-inner">
-            <div class="footer-brand"><span class="footer-brand-the">WORD</span> LEDGER</div>
-            <p class="footer-copy">&copy; 2026</p>
-            <p class="footer-vol">the truth shall make you free</p>
-        </div>
-    </footer>
-    <script src="script.js" defer></script>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Abimelech</h3>
+              <span class="meta">king of Gerar</span>
+            </div>
+            <p>scripture</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
 
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Aaron</h3>
+              <span class="meta">Egypt - Land of Goshen</span>
+            </div>
+             <p>scripture</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Ahab</h3>
+              <span class="meta">Northern Kingdom of Israel</span>
+            </div>
+             <p>scripture</p>
+          </summary>
+          <div class="entry-detail">
+           Description
+          </div>
+        </details>
+
+         <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Amos</h3>
+              <span class="meta">Tekoa - Southern Kingdom of Judah</span>
+            </div>
+             <p>scripture</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+
+      </section>
+
+      <section id="letter-b" class="letter-group">
+        <h2>B</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Barnabas</h3>
+              <span class="meta">birthplace or title</span>
+            </div>
+             <p>scripture</p>
+          </summary>
+          <div class="entry-detail">
+           Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-c" class="letter-group">
+        <h2>C</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Caleb</h3>
+               <span class="meta">birthplace or title</span>
+            </div>
+            <p>scripture</p>
+          </summary>
+          <div class="entry-detail">
+           Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-d" class="letter-group">
+        <h2>D</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>David</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>scripture</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-e" class="letter-group">
+        <h2>E</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Elijah</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>scripture</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-f" class="letter-group">
+        <h2>F</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Felix</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+           <p>scripture</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-g" class="letter-group">
+        <h2>G</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Gideon</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>scripture</p>
+          </summary>
+          <div class="entry-detail">
+           Description
+          </div>
+        </details>
+
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Gabriel</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>scripture</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-h" class="letter-group">
+        <h2>H</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Hannah</h3>
+                <span class="meta">birthplace or title</span>
+            </div>
+           <p>scripture</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-i" class="letter-group">
+        <h2>I</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Isaac</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>scripture</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-j" class="letter-group">
+        <h2>J</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Jesus</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+           <p>timeline</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-k" class="letter-group">
+        <h2>K</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Korah</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>timeline</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-l" class="letter-group">
+        <h2>L</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Luke</h3>
+                <span class="meta">birthplace or title</span>
+            </div>
+            <p>timeline</p>
+          </summary>
+          <div class="entry-detail">
+           Description
+          </div>
+        </details>
+      </section>
+
+        <section id="letter-m" class="letter-group">
+        <h2>M</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Moses</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>timeline</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-n" class="letter-group">
+        <h2>N</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Noah</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>timeline</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-o" class="letter-group">
+        <h2>O</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Obadiah</h3>
+                <span class="meta">birthplace or title</span>
+            </div>
+            <p>timeline</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-p" class="letter-group">
+        <h2>P</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Paul</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>timeline</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-q" class="letter-group">
+        <h2>Q</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Quartus</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>timeline</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+
+      <section id="letter-r" class="letter-group">
+        <h2>R</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Ruth</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>timeline</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-s" class="letter-group">
+        <h2>S</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Samuel</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>timeline</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-t" class="letter-group">
+        <h2>T</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Timothy</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>timeline</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-u" class="letter-group">
+        <h2>U</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Uriah</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>timeline</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-v" class="letter-group">
+        <h2>V</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Vashti</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>timeline</p>
+          </summary>
+          <div class="entry-detail">
+           Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-w" class="letter-group">
+        <h2>W</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Woman at the Well</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>timeline</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-x" class="letter-group">
+        <h2>X</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Xerxes</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>Description</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-y" class="letter-group">
+        <h2>Y</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Young Ruler</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>Timeline</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+        </details>
+      </section>
+
+      <section id="letter-z" class="letter-group">
+        <h2>Z</h2>
+        <details class="entry-row">
+          <summary>
+            <div class="entry-head">
+              <h3>Zechariah</h3>
+                 <span class="meta">birthplace or title</span>
+            </div>
+            <p>timeline</p>
+          </summary>
+          <div class="entry-detail">
+            Description
+          </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
 </body>
-
 </html>
-
-<!--
-  Credit Web Design/Layout/Code Only - https://codepen.io/Justin-Ross-Rythorian/pen/azBwVZx
-
-  Permission is hereby granted, free of charge, to any person obtaining a copy
-  of this software and associated documentation files (the "Software"), to deal
-  in the Software without restriction, including without limitation the rights
-  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-  copies of the Software, and to permit persons to whom the Software is
-  furnished to do so, subject to the following conditions:
-
-  The above copyright notice and this permission notice shall be included in all
-  copies or substantial portions of the Software.
-
-  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-  SOFTWARE.
--->

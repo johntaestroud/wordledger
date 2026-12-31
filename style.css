@@ -699,6 +699,22 @@ html {
   color:#8c5346;
 }
 
+.inset-box {
+  background-color: #f0f2f500;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 16px;
+  font-family: monospace;
+
+    /* Vertical scroll settings */
+  max-height: 200px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  
+  /* Inset shadow effect */
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.12);
+}
+
 a {
   text-decoration: none;
   color: var(--fg);

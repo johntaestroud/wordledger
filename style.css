@@ -81,7 +81,8 @@ html.dark {
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  /* font-family: 'Inter', system-ui, -apple-system, sans-serif; */
+  font-family: 'EB Garamond', 'Crimson Pro', Georgia, serif;;
   background: var(--bg);
   color: var(--fg);
   min-height: 100vh;
@@ -704,7 +705,7 @@ html {
   border: 1px solid #d1d5db;
   border-radius: 6px;
   padding: 16px;
-  font-family: monospace;
+  font-family: 'EB Garamond', 'Crimson Pro', Georgia, serif;
 
     /* Vertical scroll settings */
   max-height: 200px;
@@ -908,7 +909,7 @@ a {
   padding: 1rem 1.25rem;
   background-color: #f3f0e9;
   border-left: 2px solid #9aa896;
-  font-size: 0.92rem;
+  font-size: 0.93rem;
   line-height: 1.7;
   color: #3f453e;
   border-radius: 0 6px 6px 0;

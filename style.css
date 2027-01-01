@@ -720,6 +720,17 @@ html {
   position: relative;
   border-bottom: 1px dashed #6b7280;
   cursor: help;
+  outline: none; /* Removes the default blue tap/focus ring */
+}
+
+/* Trigger on desktop hover AND mobile tap/focus */
+.custom-tip:hover::after,
+.custom-tip:hover::before,
+.custom-tip:focus::after,
+.custom-tip:focus::before {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
 }
 
 /* The tooltip box */

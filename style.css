@@ -726,12 +726,14 @@ html {
 /* Trigger on desktop hover AND mobile tap/focus */
 .custom-tip:hover::after,
 .custom-tip:hover::before,
-.custom-tip:focus::after,
-.custom-tip:focus::before {
+.custom-tip.active::after,
+.custom-tip.active::before {
   opacity: 1;
   visibility: visible;
   transform: translateX(-50%) translateY(0);
 }
+
+
 
 /* The tooltip box */
 .custom-tip::after {

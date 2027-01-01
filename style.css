@@ -733,8 +733,6 @@ html {
   transform: translateX(-50%) translateY(0);
 }
 
-
-
 /* The tooltip box */
 .custom-tip::after {
   content: attr(data-tooltip);

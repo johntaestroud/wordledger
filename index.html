@@ -622,6 +622,15 @@
   </div>
 
   <script src="script.js"></script>
+  <script>
+  document.addEventListener('click', (e) => {
+    const tip = e.target.closest('.custom-tip');
+    document.querySelectorAll('.custom-tip.active').forEach(el => {
+      if (el !== tip) el.classList.remove('active');
+    });
+    if (tip) tip.classList.toggle('active');
+  });
+</script>
 </body>
 
 </html>
